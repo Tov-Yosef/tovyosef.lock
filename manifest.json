@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "tovyosef.lock",
+  "name": "My Lock Screen",
+  "version": "1.0.0",
+  "author": "tovyosef",
+  "description": "Enhanced session lock with live clock, weather, MPRIS media controls, and password reveal toggle.",
+  "omarchy": {
+    "capabilities": [
+      "authentication"
+    ],
+    "clonedFrom": "omarchy.lock"
+  },
+  "kinds": [
+    "service"
+  ],
+  "keepLoaded": true,
+  "entryPoints": {
+    "service": "Service.qml"
+  }
+}
